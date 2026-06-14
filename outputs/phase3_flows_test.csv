@@ -1,0 +1,3 @@
+standard,nSta,mcs,channelWidthMHz,guardIntervalNs,antennas,spatialStreams,ulOfdma,bsrp,useCentral26TonesRus,ulPsduSize,maxCreditsUs,noiseFigureDb,txPowerDbm,flowId,sourceAddress,destinationAddress,stationIndex,distanceFromApMeters,txPackets,rxPackets,lostPackets,throughputMbps,meanDelayMs,lossRatio
+WiFi6-UORA,2,7,40,800,2,2,1,1,1,500,1000,7.000000000,20.000000000,1,192.168.3.3,192.168.3.1,2,12.923225316,1,1,0,0.381303522,2.538660000,0.000000000
+WiFi6-UORA,2,7,40,800,2,2,1,1,1,500,1000,7.000000000,20.000000000,1,192.168.3.3,192.168.3.1,2,12.923225316,1,1,0,0.381303522,2.538660000,0.000000000

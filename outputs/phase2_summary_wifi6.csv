@@ -1,0 +1,2 @@
+standard,mcs,channelWidthMHz,guardIntervalNs,antennas,spatialStreams,ulOfdma,bsrp,noiseFigureDb,txPowerDbm,observedUplinkFlows,averageThroughputMbps,averageDelayMs,jainFairnessIndex
+WiFi6-802.11ax,7,80,800,2,2,1,1,7.000000000,20.000000000,5,0.013108473,1.448574689,0.918972959

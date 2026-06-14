@@ -1,0 +1,3 @@
+standard,nSta,mcs,channelWidthMHz,guardIntervalNs,antennas,spatialStreams,ulOfdma,bsrp,useCentral26TonesRus,ulPsduSize,maxCreditsUs,noiseFigureDb,txPowerDbm,observedUplinkFlows,averageThroughputMbps,averageDelayMs,packetLossRatio,jainFairnessIndex
+WiFi6-UORA,2,7,40,800,2,2,1,1,1,500,1000,7.000000000,20.000000000,1,0.190651761,2.538660000,0.000000000,0.500000000
+WiFi6-UORA,2,7,40,800,2,2,1,1,1,500,1000,7.000000000,20.000000000,1,0.190651761,2.538660000,0.000000000,0.500000000
